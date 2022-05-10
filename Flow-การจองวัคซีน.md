@@ -1,6 +1,6 @@
 # **USER FLOW**
 
-<img src="https://fv2-3.failiem.lv/thumb_show.php?i=v3ucd9us2&view" width="800"/> <br/>
+![image](https://user-images.githubusercontent.com/56461130/167587688-c582cac9-8568-469a-835c-c654c6c46ce3.png)
 
 # **UI FLOW**
 
