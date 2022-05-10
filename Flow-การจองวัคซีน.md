@@ -4,6 +4,8 @@
 
 # **UI FLOW**
 
+![image](https://user-images.githubusercontent.com/56461130/167588087-9c4aa81c-b982-429d-ba61-5cdf6b5933d2.png)
+
 ![image](https://user-images.githubusercontent.com/56461130/167579605-3c3196e1-0dd8-4ba0-952a-0805c438d3e1.png)
 
 1. First Page : User ทำการกดจองคิวลงทะเบียนวัคซีน เพื่อไปสู่หน้าถัดไป
