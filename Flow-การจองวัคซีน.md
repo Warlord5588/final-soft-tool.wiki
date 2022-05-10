@@ -21,14 +21,14 @@
 ![image](https://user-images.githubusercontent.com/56461130/167582465-e1a2372a-0215-4a02-b365-f48d470f071c.png)
 
 * First Page
-1. Design ออกแบบเพื่อให้ User เข้าใจว่าเพียงกดลงทะเบียนเพื่อไปหน้าถัดไป
-2. Test ว่าสามารถกดไปหน้าถัดไปได้หรือไม่
-3. Deploy การ Deploy ในส่วนของหน้า First Page จะใช้ Docker ในการ Deploy
+       1. Design ออกแบบเพื่อให้ User เข้าใจว่าเพียงกดลงทะเบียนเพื่อไปหน้าถัดไป
+       2. Test ว่าสามารถกดไปหน้าถัดไปได้หรือไม่
+       3. Deploy การ Deploy ในส่วนของหน้า First Page จะใช้ Docker ในการ Deploy
 
 * Register Page
-1. Design ออกแบบเพื่อให้ User เข้าใจว่าเพียงกดลงทะเบียนเพื่อไปหน้าถัดไป
-2. Test โดยการ Test ของหน้า Register Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
-3. Deploy การ Deploy ในส่วนของหน้า First Page จะใช้ Docker ในการ Deploy
+       1. Design ออกแบบเพื่อให้ User เข้าใจว่าเพียงกดลงทะเบียนเพื่อไปหน้าถัดไป
+       2. Test โดยการ Test ของหน้า Register Page ก็จะใช้ในส่วนของ Acceptance Test มาเช็กและทำการแก้ไข
+       3. Deploy การ Deploy ในส่วนของหน้า First Page จะใช้ Docker ในการ Deploy
 
 ## Backend
 
