@@ -21,3 +21,11 @@
 ![image](https://user-images.githubusercontent.com/56461130/167582465-e1a2372a-0215-4a02-b365-f48d470f071c.png)
 
 ## Backend
+
+## Database
+
+### Register Collection
+Field | คำอธิบาย
+:---: | :---:
+Telephone | เบอร์สำหรับการรับรหัส OTP
+OTP Number | รหัส OTP สำหรับการลงทะเบียน
