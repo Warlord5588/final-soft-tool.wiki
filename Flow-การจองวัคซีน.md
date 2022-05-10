@@ -34,7 +34,11 @@
 
 ## Backend
 
+![image](https://user-images.githubusercontent.com/56461130/167586756-a9f5fbf3-e2b6-48ec-86d2-eeafca0b4323.png)
+
 ## Database
+
+![image](https://user-images.githubusercontent.com/56461130/167586816-57523ab6-3df7-49ff-8360-1d9157c314a0.png)
 
 ### Register Collection Page
 Field | คำอธิบาย
