@@ -15,6 +15,8 @@
 
 # **Acceptance Test**
 
+![image](https://user-images.githubusercontent.com/56461130/167586317-d04fdab4-4e5b-46cf-9bd4-7e0738654743.png)
+
 # **Technical** 
 
 ## Frontend
