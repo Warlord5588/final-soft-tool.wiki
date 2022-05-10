@@ -1,10 +1,3 @@
-# **Project Management Tool**
-
-## Github
-
-สาเหตุที่เลือกใช้เพราะ ใช้ง่าย สะดวก สามารถใช้งานได้ฟรี รวมถึงมีการแสดงข้อมูลว่าสมาชิกได้ทำการ เพิ่ม ลบ หรือ ทำการแก้ไข
-ข้อมูลส่วนไหนบ้าง อีกทั้งยังรอบรับ ทั้ง Platform Window และ MacOs 
-
 # **USER FLOW**
 
 ![image](https://user-images.githubusercontent.com/56461130/167587688-c582cac9-8568-469a-835c-c654c6c46ce3.png)
